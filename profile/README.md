@@ -6,6 +6,7 @@ heripo lab is a nonprofit organization that brings together archaeology and soft
 
 ## 🕖 History
 
+- 2026 Nov 28 — Presented the poster “Structuring Archaeological Data for Research: The heripo Project” at the 2026 KADH Annual Conference (Cho, Hayoung & Kim, Hongyeon)
 - 2026 Nov 7 — Presented “From Accumulation to Circulation: The Next 50 Years of Korean Archaeology” at the Future Generations Forum of the 50th Annual Meeting of the Korean Archaeological Society (Kim, Hongyeon & Cho, Hayoung) — R&D applications in education and cultural content, and a vision for knowledge circulation
 - 2026 Nov 6 — Presented the poster “A Three-Stage Model and Openness Strategy for Transforming Excavation Reports into Data” at the 50th Annual Meeting of the Korean Archaeological Society (Cho, Hayoung; Kim, Hongyeon; Kim, Gaeun)
 - 2026 Oct 30 — Released [heripo engine 0.2.0](https://github.com/heripo-lab/heripo-engine/tree/v0.2.0), implementing archaeological data ledger extraction
